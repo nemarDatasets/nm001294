@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001294-blue)](https://doi.org/10.82901/nemar.nm001294)
+
 # MyoKi: A database of multimodal myography and hand kinematics during realistic daily life activities
 
 ## Overview
