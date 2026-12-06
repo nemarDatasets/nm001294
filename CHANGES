@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EMG BDF conversion of raw 2000 Hz 12-channel Delsys Trigno sEMG across all 35 MyoKi participants (P01..P35) from figshare:28696778 (10.6084/m9.figshare.28696778.v1).

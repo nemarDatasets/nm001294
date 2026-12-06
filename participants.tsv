@@ -1,0 +1,36 @@
+participant_id	subset	age	sex	height_m	weight_kg	forearm_circumference_cm	triceps_skinfold_mm	handedness	notes
+sub-P01	subset1	24	M	1.7	64.0	26.0	11.0	right	n/a
+sub-P02	subset1	24	F	1.69	75.0	24.0	21.0	right	n/a
+sub-P03	subset1	26	M	1.88	85.0	28.0	9.0	right	n/a
+sub-P04	subset1	21	M	1.83	80.0	30.0	11.0	right	n/a
+sub-P05	subset1	19	F	1.68	64.0	25.0	16.0	right	Repetition 2 missing of task 67
+sub-P06	subset1	56	M	1.89	99.5	29.5	12.0	right	n/a
+sub-P07	subset1	33	F	1.63	82.0	28.0	27.0	right	n/a
+sub-P08	subset1	30	M	1.77	84.0	28.0	21.0	right	n/a
+sub-P09	subset1	55	F	1.65	88.0	29.0	37.0	right	n/a
+sub-P10	subset1	63	M	1.82	96.0	29.3	26.0	right	n/a
+sub-P11	subset1	31	M	1.83	93.0	29.0	19.0	right	n/a
+sub-P12	subset1	55	F	1.64	84.0	29.0	30.0	right	n/a
+sub-P13	subset1	68	F	1.68	61.0	23.5	18.0	right	n/a
+sub-P14	subset1	73	M	1.78	74.0	28.0	16.0	right	n/a
+sub-P15	subset1	30	F	1.74	68.0	25.7	21.0	right	n/a
+sub-P16	subset1	62	M	1.93	92.0	28.5	13.0	left	n/a
+sub-P17	subset1	47	M	1.8	80.0	28.5	21.0	right	n/a
+sub-P18	subset1	59	M	1.78	66.0	25.5	33.0	right	n/a
+sub-P19	subset1	53	F	1.66	81.0	29.0	26.0	right	n/a
+sub-P20	subset1	62	M	1.78	103.0	30.0	26.0	right	EMG sensors 7 and 8 detached and are not usable
+sub-P21	subset1	76	M	1.74	92.0	29.0	11.0	right	n/a
+sub-P22	subset1	54	F	1.7	58.0	25.9	25.0	right	n/a
+sub-P23	subset1	22	F	1.63	61.0	25.0	23.0	right	n/a
+sub-P24	subset1	48	F	1.63	56.0	23.0	26.0	right	n/a
+sub-P25	subset1	21	F	1.7	51.5	22.0	11.0	left	n/a
+sub-P26	subset2	64	M	1.7	69.0	26.3	12.0	right	n/a
+sub-P27	subset2	31	F	1.68	62.0	23.9	6.0	right	n/a
+sub-P28	subset2	48	F	1.63	58.0	24.5	8.0	right	n/a
+sub-P29	subset2	29	M	1.8	83.0	33.0	5.0	right	n/a
+sub-P30	subset2	28	M	1.8	80.0	26.5	13.0	left	n/a
+sub-P31	subset2	30	F	1.74	100.0	32.0	30.0	right	n/a
+sub-P32	subset2	24	F	1.68	51.0	22.6	7.0	right	n/a
+sub-P33	subset2	31	M	1.93	85.0	28.5	5.5	left	n/a
+sub-P34	subset2	34	M	1.75	89.0	28.0	14.0	right	n/a
+sub-P35	subset2	21	F	1.77	65.0	24.3	6.0	right	n/a

@@ -1,0 +1,46 @@
+{
+  "subset": {
+    "Description": "MyoKi acquisition cohort subset",
+    "Levels": {
+      "subset1": "Participants P01-P25 (12-ch sEMG + 9 IMUs + 18-joint CyberGlove, without FMG)",
+      "subset2": "Participants P26-P35 (12-ch sEMG + 9 IMUs + 18-joint CyberGlove + 24-ch FMG bracelet)"
+    }
+  },
+  "age": {
+    "Description": "Participant age at acquisition",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant sex from Participant_information.xlsx",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "height_m": {
+    "Description": "Body height converted from cm to m",
+    "Units": "m"
+  },
+  "weight_kg": {
+    "Description": "Body mass",
+    "Units": "kg"
+  },
+  "forearm_circumference_cm": {
+    "Description": "Maximum circumference of right forearm at bracelet placement",
+    "Units": "cm"
+  },
+  "triceps_skinfold_mm": {
+    "Description": "Subcutaneous skinfold thickness measured at right triceps",
+    "Units": "mm"
+  },
+  "handedness": {
+    "Description": "Self-reported dominant hand",
+    "Levels": {
+      "right": "Right-handed",
+      "left": "Left-handed"
+    }
+  },
+  "notes": {
+    "Description": "Acquisition anomaly notes from Participant_information.xlsx ('n/a' if none)"
+  }
+}

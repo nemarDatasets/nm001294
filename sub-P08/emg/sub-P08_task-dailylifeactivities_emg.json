@@ -1,0 +1,23 @@
+{
+  "TaskName": "dailylifeactivities",
+  "Manufacturer": "Delsys",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3797.0,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Right arm: EMG01-EMG06 equally spaced around largest forearm circumference via custom bracelet (EMG06 aligned with cubital fossa); EMG07-EMG08 distal forearm; EMG09 biceps brachii; EMG10 triceps brachii; EMG11-EMG12 lateral/anterior-posterior deltoid.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 12,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "74 realistic daily-life hand and upper-limb tasks (pick-and-place, manipulation, typing, finger/wrist movements) repeated 6 times in fixed task-set cycles (Subset 1 (no FMG); Andreas et al., 2025).",
+  "ManufacturersModelName": "Trigno Avanti (8x) + Trigno Quattro (1x), Mode 65",
+  "HardwareFilters": "n/a",
+  "InstitutionName": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany"
+}

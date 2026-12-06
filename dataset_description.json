@@ -1,0 +1,28 @@
+{
+  "Name": "MyoKi: A database of multimodal myography and hand kinematics during realistic daily life activities",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Daniel Andreas",
+    "Dominik Werner",
+    "Zhongshi Hou",
+    "Anany Dwivedi",
+    "Claudio Castellini",
+    "Philipp Beckerle"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The data collection from 35 participants with no upper limb mobility limitations within two subsets was in accordance with the Institutional Ethics Committee of the Friedrich-Alexander-Universität Erlangen-Nürnberg (24-439-S 2024-12-11)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-05852-6"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.28696778.v1",
+      "DOI": "10.6084/m9.figshare.28696778.v1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

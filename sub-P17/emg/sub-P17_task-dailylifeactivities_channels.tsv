@@ -1,0 +1,13 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG01	EMG	uV	n/a	n/a	Delsys Trigno Avanti forearm bracelet module 1 (equally spaced proximal right forearm)	2000.0	good	n/a
+EMG02	EMG	uV	n/a	n/a	Delsys Trigno Avanti forearm bracelet module 2 (equally spaced proximal right forearm)	2000.0	good	n/a
+EMG03	EMG	uV	n/a	n/a	Delsys Trigno Avanti forearm bracelet module 3 (equally spaced proximal right forearm)	2000.0	good	n/a
+EMG04	EMG	uV	n/a	n/a	Delsys Trigno Avanti forearm bracelet module 4 (equally spaced proximal right forearm)	2000.0	good	n/a
+EMG05	EMG	uV	n/a	n/a	Delsys Trigno Avanti forearm bracelet module 5 (equally spaced proximal right forearm)	2000.0	good	n/a
+EMG06	EMG	uV	n/a	n/a	Delsys Trigno Avanti forearm bracelet module 6 (aligned with right cubital fossa)	2000.0	good	n/a
+EMG07	EMG	uV	n/a	n/a	Delsys Trigno Avanti distal right forearm between modules 5 and 6 (flexor digitorum superficialis)	2000.0	good	n/a
+EMG08	EMG	uV	n/a	n/a	Delsys Trigno Avanti distal right forearm between modules 1 and 2	2000.0	good	n/a
+EMG09	EMG	uV	n/a	n/a	Delsys Trigno Quattro ch1 over center of right biceps brachii	2000.0	good	n/a
+EMG10	EMG	uV	n/a	n/a	Delsys Trigno Quattro ch2 over center of right triceps brachii	2000.0	good	n/a
+EMG11	EMG	uV	n/a	n/a	Delsys Trigno Quattro ch3 at intersection of right lateral and anterior deltoid	2000.0	good	n/a
+EMG12	EMG	uV	n/a	n/a	Delsys Trigno Quattro ch4 at intersection of right lateral and posterior deltoid	2000.0	good	n/a
