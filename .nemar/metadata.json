@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Daniel Andreas": {
+      "orcid": "0000-0002-0266-6637"
+    },
+    "Dominik Werner": {
+      "orcid": "0009-0005-8326-1349"
+    },
+    "Zhongshi Hou": {
+      "orcid": "0009-0009-2746-7050"
+    },
+    "Anany Dwivedi": {
+      "orcid": "0000-0003-3262-6676"
+    },
+    "Claudio Castellini": {
+      "orcid": "0000-0002-7346-2180"
+    },
+    "Philipp Beckerle": {
+      "orcid": "0000-0001-5703-6029"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28696778.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05852-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001294",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001294",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "MyoKi: A database of multimodal myography and hand kinematics during realistic daily life activities",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "9.18 GB (37 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "MyoKi is a database of continuous 12-channel wireless surface electromyography recorded from the right arm of 35 healthy adults performing 74 realistic daily-life hand and arm tasks. Each participant completed six task-set repetitions, and the recordings come with sample-aligned task, grasp and repetition annotations. This BIDS-EMG conversion contains the unfiltered raw sEMG signals in BDF format. It omits the auxiliary accelerometer, gyroscope, glove and force myography data of the original release.",
+  "methods_description": "sEMG was recorded at a nominal 2000 Hz with eight Delsys Trigno Avanti sensors and one Trigno Quattro 4-channel sensor. The sensors were placed around the right forearm, on the biceps, on the triceps and on the deltoid. Participants performed 74 daily-life tasks across 6 repetitions. The source MATLAB data were converted to 24-bit BDF with MNE-BIDS, with task, grasp and repetition annotations stored in events files.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "hand kinematics"
+    },
+    {
+      "term": "activities of daily living"
+    },
+    {
+      "term": "grasp"
+    },
+    {
+      "term": "myography"
+    }
+  ],
+  "source_hash": "0d5d18b4caf0c9cd22c0db00cf8c4c3f236b1aa13b54d91efec421686bd190f1"
+}
